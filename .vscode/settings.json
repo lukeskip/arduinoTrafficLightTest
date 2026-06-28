@@ -1,3 +1,31 @@
 {
-    "C_Cpp.default.configurationProvider": "platformio.platformio-ide"
+    "C_Cpp.default.configurationProvider": "platformio.platformio-ide",
+    "clangd.arguments": [
+        "--query-driver=/Users/cheko/.platformio/packages/toolchain-xtensa-esp32/bin/xtensa-esp32-elf-*"
+    ],
+    "dbcode.ai.inlineCompletion": false,
+    "editor.inlineSuggest.enabled": false,
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "github.copilot.inlineSuggest.enable": false,
+    "geminicodeassist.enable": false,
+    "google.gemini.enableCodeCompletion": false,
+    "google.gemini.inlineSuggest.enabled": false,
+    "codeium.enableCodeium": false,
+    "supermaven.enable": false,
+    "supermaven.enabled": false,
+    "tabnine.experimental.inline.enable": false,
+    "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.wordBasedSuggestions": "off",
+    "editor.acceptSuggestionOnEnter": "off",
+    "editor.parameterHints.enabled": false,
+    "editor.suggest.preview": false,
+    "editor.inlineSuggest.showToolbar": "never"
 }

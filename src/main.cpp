@@ -1,23 +1,29 @@
 #include <Arduino.h>
+#include "utils/blinkLed.h"
 
-// Most ESP32 dev boards have the built-in LED on GPIO 2.
-// If your board uses a different pin, change this value.
-#ifndef LED_BUILTIN
-#define LED_BUILTIN 2
-#endif
+int RED = 13;
+int GREEN = 12;
+int YELLOW = 25;
 
 void setup() {
   // Initialize the LED pin as an output
-  pinMode(LED_BUILTIN, OUTPUT);
+  pinMode(RED, OUTPUT);
+  pinMode(GREEN, OUTPUT);
+  pinMode(YELLOW, OUTPUT);
 }
 
 void loop() {
-  // Turn the LED on (HIGH is the voltage level)
-  digitalWrite(LED_BUILTIN, HIGH);
-  // Wait for a second
-  delay(1000);
-  // Turn the LED off by making the voltage LOW
-  digitalWrite(LED_BUILTIN, LOW);
-  // Wait for a second
-  delay(1000);
+  
+  digitalWrite(GREEN, HIGH);
+  delay(5000);
+  blinkLed(GREEN, 5, 500);
+
+  digitalWrite(YELLOW, HIGH);
+  delay(2000);
+  blinkLed(YELLOW, 2, 500);
+
+  digitalWrite(RED, HIGH);
+  delay(5000);
+
+  digitalWrite(RED, LOW);
 }

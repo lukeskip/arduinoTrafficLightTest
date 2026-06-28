@@ -12,7 +12,7 @@
     },
     {
       "type": "wokwi-led",
-      "id": "led1",
+      "id": "led_red",
       "top": -120,
       "left": 120,
       "attrs": {
@@ -21,18 +21,60 @@
     },
     {
       "type": "wokwi-resistor",
-      "id": "r1",
+      "id": "r_red",
       "top": -60,
       "left": 120,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_yellow",
+      "top": -120,
+      "left": 180,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_yellow",
+      "top": -60,
+      "left": 180,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_green",
+      "top": -120,
+      "left": 240,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_green",
+      "top": -60,
+      "left": 240,
       "attrs": {
         "value": "220"
       }
     }
   ],
   "connections": [
-    [ "esp32:2", "led1:A", "green", [ "h0" ] ],
-    [ "led1:C", "r1:1", "black", [ "v0" ] ],
-    [ "r1:2", "esp32:GND", "black", [ "h0" ] ]
+    [ "esp32:13", "led_red:A", "red", [ "h0" ] ],
+    [ "led_red:C", "r_red:1", "black", [ "v0" ] ],
+    [ "r_red:2", "esp32:GND", "black", [ "h0" ] ],
+    [ "esp32:25", "led_yellow:A", "yellow", [ "h0" ] ],
+    [ "led_yellow:C", "r_yellow:1", "black", [ "v0" ] ],
+    [ "r_yellow:2", "esp32:GND", "black", [ "h0" ] ],
+    [ "esp32:12", "led_green:A", "green", [ "h0" ] ],
+    [ "led_green:C", "r_green:1", "black", [ "v0" ] ],
+    [ "r_green:2", "esp32:GND", "black", [ "h0" ] ]
   ],
   "dependencies": {}
 }
